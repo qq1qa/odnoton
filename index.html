@@ -404,7 +404,7 @@ footer{border-top:1px solid var(--line);padding-block:56px 36px}
           <p>ODNOTON — небольшая мастерская базовой одежды. Мы делаем дюжину вещей в одном цвете и не гонимся за трендами: выбираем плотные ткани, отшиваем маленькими партиями и чиним то, что износилось.</p>
           <ul class="mats">
             <li><span>01</span>Органический хлопок, 240–450 г/м²</li>
-            <li><span>02</span>Лён костромской выделки</li>
+            <li><span>02</span>Лён португальской выделки</li>
             <li><span>03</span>Мериносовая шерсть и драп</li>
           </ul>
         </div>
@@ -629,7 +629,7 @@ const PRODUCTS=[
  {id:'straight',cat:'pants',type:'pants',opt:{style:'straight'},name:'Брюки «Прямые»',price:5290,colors:[['Мох','#8A8566'],['Чёрный','#222223'],['Песочный','#CDBFA6']],sizes:SZ,
   desc:'Прямые брюки из хлопкового твила. Высокая посадка, скрытая застёжка, косые карманы. Базовая модель на каждый день.',specs:['Хлопковый твил, 280 г/м²','Прямой крой, высокая посадка','Пошив: Порту']},
  {id:'wide',cat:'pants',type:'pants',opt:{style:'wide'},name:'Брюки «Широкие»',price:5990,colors:[['Лён','#D9CFBA'],['Графит','#34353A']],sizes:SZ,
-  desc:'Широкие брюки из льна и вискозы. Свободная посадка и мягкая драпировка, на эластичном поясе со шнуром.',specs:['Лён 55%, вискоза 45%','Широкий крой','Пошив: Кострома']},
+  desc:'Широкие брюки из льна и вискозы. Свободная посадка и мягкая драпировка, на эластичном поясе со шнуром.',specs:['Лён 55%, вискоза 45%','Широкий крой','Пошив: Порту']},
  {id:'coat',cat:'outer',type:'coat',name:'Пальто «Минимал»',price:14900,badge:'Лимит',colors:[['Верблюд','#B8977A'],['Чёрный','#222223']],sizes:SZ,
   desc:'Прямое пальто из шерстяного драпа, 80% шерсти. Двубортная застёжка, глубокие карманы, подклад из вискозы.',specs:['Шерсть 80%, 620 г/м²','Прямой силуэт, длина до колена','Пошив: Порту']},
  {id:'overshirt',cat:'outer',type:'overshirt',name:'Овершот «Рабочий»',price:7490,colors:[['Олива','#6F7157'],['Песочный','#C7B89C'],['Тёмно-синий','#2B3445']],sizes:SZ,
@@ -891,6 +891,121 @@ if('IntersectionObserver' in window){
 /* ---------- boot ---------- */
 load();renderChips();renderGrid();initHero();renderCart();
 })();
+</script>
+<script type="application/json" id="i18n-dict">{"пн":["пн","Mon"],"вт":["вт","Tue"],"ср":["ср","Wed"],"чт":["чт","Thu"],"пт":["пт","Fri"],"сб":["сб","Sat"],"вс":["нд","Sun"],"понедельник":["понеділок","Monday"],"вторник":["вівторок","Tuesday"],"среда":["середа","Wednesday"],"четверг":["четвер","Thursday"],"пятница":["п’ятниця","Friday"],"суббота":["субота","Saturday"],"воскресенье":["неділя","Sunday"],"января":["січня","January"],"февраля":["лютого","February"],"марта":["березня","March"],"апреля":["квітня","April"],"мая":["травня","May"],"июня":["червня","June"],"июля":["липня","July"],"августа":["серпня","August"],"сентября":["вересня","September"],"октября":["жовтня","October"],"ноября":["листопада","November"],"декабря":["грудня","December"],"янв.":["січ.","Jan"],"февр.":["лют.","Feb"],"мар.":["бер.","Mar"],"апр.":["квіт.","Apr"],"июн.":["черв.","Jun"],"июл.":["лип.","Jul"],"авг.":["серп.","Aug"],"сент.":["вер.","Sep"],"окт.":["жовт.","Oct"],"нояб.":["лист.","Nov"],"дек.":["груд.","Dec"],"₽":["₽","₽"],"Аксессуары":["Аксесуари","Accessories"],"базовая одежда без шума":["базовий одяг без галасу","basics without the noise"],"Базовая одежда без шума. Шьём в Порту, отправляем по всей Европе.":["Базовий одяг без галасу. Шиємо в Порту, відправляємо по всій Європі.","Basics without the noise. Made in Porto, shipped across Europe."],"базы":["бази","basics"],"Белёный":["Вибілений","Bleached"],"Белый":["Білий","White"],"бесплатная":["безкоштовна","free"],"Бесплатная доставка от":["Безкоштовна доставка від","Free shipping from"],"Бесплатно":["Безкоштовно","Free"],"Бесплатно от 6 000 ₽":["Безкоштовно від 6 000 ₽","Free over 6 000 ₽"],"Больше":["Більше","More"],"Бордо":["Бордо","Burgundy"],"Брюки":["Штани","Trousers"],"Брюки «Прямые»":["Штани «Прямі»","“Straight” trousers"],"Брюки «Широкие»":["Штани «Широкі»","“Wide” trousers"],"Быстрый просмотр":["Швидкий перегляд","Quick view"],"Быстрый просмотр:":["Швидкий перегляд:","Quick view:"],"В корзину —":["До кошика —","Add to cart —"],"Введите промокод":["Введіть промокод","Enter a promo code"],"Верблюд":["Верблюд","Camel"],"Верхняя одежда":["Верхній одяг","Outerwear"],"Весь каталог":["Увесь каталог","Full catalog"],"вещей в одной партии":["речей в одній партії","pieces per batch"],"Возврат 30 дней":["Повернення 30 днів","30-day returns"],"Возврат 30 дней · Новогодняя цена на флагман до 31 декабря":["Повернення 30 днів · Новорічна ціна на флагман до 31 грудня","30-day returns · New Year price on the flagship until 31 December"],"Всё":["Усе","All"],"Выберите размер":["Оберіть розмір","Choose a size"],"выбранный цвет карточки":["обраний колір картки","selected card colour"],"Выбрать размер":["Обрати розмір","Choose size"],"г/м² плотный футер":["г/м² щільний футер","g/m² heavyweight fleece"],"гарантия на швы":["гарантія на шви","seam guarantee"],"Глина":["Глина","Clay"],"годами.":["роками.","for years."],"Графит":["Графіт","Graphite"],"Дальше — 390 ₽ за любой заказ. Упаковка из переработанного картона.":["Далі — 390 ₽ за будь-яке замовлення. Пакування з переробленого картону.","Below that — 390 ₽ per order. Packaging made from recycled cardboard."],"Демо: оплата и оформление не подключены":["Демо: оплата й оформлення не підключені","Demo: payment and checkout are not connected"],"Демонстрационная витрина: бренд и товары вымышлены, оплата не подключена.":["Демонстраційна вітрина: бренд і товари вигадані, оплата не підключена.","Demo storefront: the brand and products are fictional, payment is not connected."],"Добавьте вещи из каталога — они появятся здесь.":["Додайте речі з каталогу — вони з’являться тут.","Add items from the catalog and they will appear here."],"Добавьте ещё":["Додайте ще","Add"],"Доставим 1–3 дня · Возврат 30 дней · Примерка при получении":["Доставимо за 1–3 дні · Повернення 30 днів · Приміряння під час отримання","Delivery in 1–3 days · 30-day returns · Try on at delivery"],"Доставка":["Доставка","Delivery"],"Доставка 1–3 дня":["Доставка 1–3 дні","Delivery in 1–3 days"],"Доставка для вас":["Доставка для вас","Delivery for you"],"Доставка и возврат":["Доставка і повернення","Delivery & returns"],"Ежедневно, 10:00–20:00":["Щодня, 10:00–20:00","Daily, 10:00–20:00"],"Закрыть":["Закрити","Close"],"Закрыть корзину":["Закрити кошик","Close cart"],"Здесь пока тихо":["Тут поки що тихо","It’s quiet here for now"],"Зип-худи «Тишина»":["Зіп-худі «Тиша»","“Silence” zip hoodie"],"Зип-худи на металлической молнии. Те же 450 г/м², но с прямым силуэтом и прорезными карманами — удобно надевать поверх футболки.":["Зіп-худі на металевій блискавці. Ті самі 450 г/м², але з прямим силуетом і прорізними кишенями — зручно одягати поверх футболки.","Zip hoodie with a metal zipper. The same 450 g/m², but with a straight fit and welt pockets — easy to throw over a T-shirt."],"и доставка бесплатна":["і доставка безкоштовна","and delivery is free"],"из":["з","of"],"Итого":["Разом","Total"],"Каталог":["Каталог","Catalog"],"Категории":["Категорії","Categories"],"Количество":["Кількість","Quantity"],"Коллекция осень — зима":["Колекція осінь — зима","Autumn — winter collection"],"Контакты":["Контакти","Contacts"],"Корзина":["Кошик","Cart"],"Крупный план: верх":["Великий план: верх","Close-up: top"],"Крупный план: ткань":["Великий план: тканина","Close-up: fabric"],"Курьер подождёт 15 минут. Берёте то, что подошло, остальное увозит обратно.":["Кур’єр почекає 15 хвилин. Берете те, що підійшло, решту забирає назад.","The courier waits 15 minutes. Keep what fits, the rest goes back with them."],"Курьером по Берлину и Амстердаму, в остальные города — через пункты выдачи.":["Кур’єром по Берліну та Амстердаму, в інші міста — через пункти видачі.","By courier in Berlin and Amsterdam, to other cities via pickup points."],"Лён":["Льон","Linen"],"Лён 55%, вискоза 45%":["Льон 55%, віскоза 45%","Linen 55%, viscose 45%"],"Лён португальской выделки":["Льон португальської вичинки","Portuguese-woven linen"],"лет":["років","years"],"Лимит":["Ліміт","Limited"],"Лонгслив «Лён и хлопок»":["Лонгслів «Льон і бавовна»","“Linen & Cotton” long sleeve"],"Лонгслив из хлопка с добавлением льна: дышит летом, греет под пальто. Манжеты на резинке и чистый шов без бирок.":["Лонгслів із бавовни з додаванням льону: дихає влітку, гріє під пальтом. Манжети на резинці та чистий шов без бирок.","Cotton-linen long sleeve: breathable in summer, warm under a coat. Ribbed cuffs and a clean seam with no tags."],"Магазин":["Магазин","Shop"],"Меньше":["Менше","Less"],"Меню":["Меню","Menu"],"Меринос 100%":["Меринос 100%","Merino 100%"],"Мериносовая шерсть и драп":["Мериносова вовна і драп","Merino wool and drap"],"моделей в коллекции":["моделей у колекції","styles in the collection"],"Молния YKK, прорезные карманы":["Блискавка YKK, прорізні кишені","YKK zipper, welt pockets"],"Молочный":["Молочний","Milk"],"Мох":["Мох","Moss"],"на главную":["на головну","to the homepage"],"Натуральный":["Натуральний","Natural"],"Не подошёл размер или цвет — заберём курьером и вернём деньги, без объяснений.":["Не підійшов розмір чи колір — заберемо кур’єром і повернемо гроші, без пояснень.","Wrong size or colour? We’ll collect it by courier and refund you, no questions asked."],"небольшая мастерская базовой одежды. Мы делаем дюжину вещей в одном цвете и не гонимся за трендами: выбираем плотные ткани, отшиваем маленькими партиями и чиним то, что износилось.":["невелика майстерня базового одягу. Ми робимо дюжину речей в одному кольорі й не женемося за трендами: обираємо щільні тканини, шиємо малими партіями й лагодимо те, що зносилося.","a small basics workshop. We make a dozen pieces in one colour and don’t chase trends: we choose dense fabrics, sew in small batches and repair what wears out."],"Новинка":["Новинка","New"],"О бренде":["Про бренд","About"],"Общий вид":["Загальний вигляд","Overview"],"Овершот «Рабочий»":["Овершот «Робочий»","“Workwear” overshirt"],"Одежда не должна кричать. Она должна":["Одяг не має кричати. Він має","Clothes shouldn’t shout. They should"],"Один размер":["Один розмір","One size"],"Одна вещь, которую носишь каждый день. Плотный футер с мягким начёсом, глубокий капюшон и крой без лишних деталей.":["Одна річ, яку носиш щодня. Щільний футер з м’яким начосом, глибокий каптур і крій без зайвих деталей.","One piece you wear every day. Heavy fleece with a soft brushed inside, a deep hood and a cut with no extra details."],"Олива":["Олива","Olive"],"органический хлопок":["органічна бавовна","organic cotton"],"Органический хлопок, 240–450 г/м²":["Органічна бавовна, 240–450 г/м²","Organic cotton, 240–450 g/m²"],"Органический хлопок, 450 г/м²":["Органічна бавовна, 450 г/м²","Organic cotton, 450 g/m²"],"Основная навигация":["Основна навігація","Main navigation"],"Открыть корзину, товаров:":["Відкрити кошик, товарів:","Open cart, items:"],"Открыть корзину, товаров: 0":["Відкрити кошик, товарів: 0","Open cart, items: 0"],"Оформить заказ":["Оформити замовлення","Checkout"],"Пальто «Минимал»":["Пальто «Мінімал»","“Minimal” coat"],"Пепельный":["Попелястий","Ash"],"Перейти в каталог":["Перейти до каталогу","Go to the catalog"],"Песочный":["Пісочний","Sand"],"По умолчанию":["За замовчуванням","Default"],"Показано":["Показано","Showing"],"Покупать —":["Купувати —","Shopping is"],"Попробуйте ODNOTON10 — скидка 10%":["Спробуйте ODNOTON10 — знижка 10%","Try ODNOTON10 for 10% off"],"Пошив: Порту":["Пошиття: Порту","Made in: Porto"],"Применить":["Застосувати","Apply"],"Примерка при получении":["Приміряння під час отримання","Try on at delivery"],"Промокод":["Промокод","Promo code"],"Промокод применён: −10%":["Промокод застосовано: −10%","Promo code applied: −10%"],"Прямое пальто из шерстяного драпа, 80% шерсти. Двубортная застёжка, глубокие карманы, подклад из вискозы.":["Пряме пальто з вовняного драпу, 80% вовни. Двобортна застібка, глибокі кишені, підкладка з віскози.","Straight coat in wool drap, 80% wool. Double-breasted closure, deep pockets, viscose lining."],"Прямой крой":["Прямий крій","Straight cut"],"Прямой крой, высокая посадка":["Прямий крій, висока посадка","Straight cut, high rise"],"Прямой крой, средняя посадка":["Прямий крій, середня посадка","Straight cut, mid rise"],"Прямой силуэт, длина до колена":["Прямий силует, довжина до коліна","Straight fit, knee length"],"Прямые брюки из хлопкового твила. Высокая посадка, скрытая застёжка, косые карманы. Базовая модель на каждый день.":["Прямі штани з бавовняного твілу. Висока посадка, прихована застібка, косі кишені. Базова модель на кожен день.","Straight trousers in cotton twill. High rise, hidden fastening, slanted pockets. A basic for every day."],"Размер":["Розмір","Size"],"Рубашка-куртка из плотного хлопка. Два нагрудных кармана, отложной воротник — можно носить как лёгкую куртку.":["Сорочка-куртка із щільної бавовни. Дві нагрудні кишені, відкладний комір — можна носити як легку куртку.","Overshirt in heavy cotton. Two chest pockets and a turn-down collar — wear it as a light jacket."],"Свитшот «Плотный 400»":["Світшот «Щільний 400»","“Heavy 400” sweatshirt"],"Свитшот из футера с начёсом, 400 г/м². Рубчик на горловине, манжетах и поясе, спущенное плечо. Плотный, но не тяжёлый.":["Світшот із футера з начосом, 400 г/м². Резинка на горловині, манжетах і поясі, спущене плече. Щільний, але не важкий.","Brushed-back fleece sweatshirt, 400 g/m². Ribbing at the neck, cuffs and hem, dropped shoulder. Dense, but not heavy."],"Свитшоты и худи":["Світшоти й худі","Sweatshirts & hoodies"],"Свободный крой":["Вільний крій","Relaxed cut"],"Свободный крой, плечо опущено":["Вільний крій, спущене плече","Relaxed cut, dropped shoulder"],"Свободный силуэт с опущенным плечом и накладным карманом. Мягкий хлопок с эффектом «застиранности» — носится как любимая вещь с первого дня.":["Вільний силует зі спущеним плечем і накладною кишенею. М’яка бавовна з ефектом «зношеності» — носиться як улюблена річ з першого дня.","A relaxed fit with a dropped shoulder and patch pocket. Soft cotton with a washed-in feel — it feels like a favourite from day one."],"Сервис":["Сервіс","Service"],"Серый меланж":["Сірий меланж","Grey marl"],"Скидка 20 процентов":["Знижка 20 відсотків","20 percent off"],"служить":["служити","to last"],"см, ручки 62 см":["см, ручки 62 см","cm, handles 62 cm"],"Сначала дешевле":["Спочатку дешевші","Price: low to high"],"Сначала дороже":["Спочатку дорожчі","Price: high to low"],"Сортировка":["Сортування","Sort"],"Соцсети":["Соцмережі","Social"],"спокойно":["спокійно","stress-free"],"Такого промокода нет":["Такого промокоду немає","This promo code doesn’t exist"],"Тёмно-синий":["Темно-синій","Navy"],"Тишина»":["Тиша»","Silence»"],"Товары":["Товари","Items"],"Удалить:":["Видалити:","Remove:"],"Универсальный размер":["Універсальний розмір","One size fits all"],"унисекс-крой":["унісекс-крій","unisex cut"],"Унисекс, свободная посадка":["Унісекс, вільна посадка","Unisex, relaxed fit"],"Флагман сезона · −20% до 31 декабря":["Флагман сезону · −20% до 31 грудня","Flagship of the season · −20% until 31 December"],"Флагман сезона. Глубокий капюшон на двойной подкладке, шнуры из хлопковой тесьмы, карман-кенгуру. Футер 450 г/м² с мягким начёсом изнутри.":["Флагман сезону. Глибокий каптур на подвійній підкладці, шнури з бавовняної тасьми, кишеня-кенгуру. Футер 450 г/м² з м’яким начосом всередині.","Flagship of the season. A deep double-lined hood, cotton tape drawcords, a kangaroo pocket. 450 g/m² fleece with a soft brushed inside."],"Футболка «Оверсайз»":["Футболка «Оверсайз»","“Oversize” T-shirt"],"Футболка «Основа»":["Футболка «Основа»","“Base” T-shirt"],"Футболка из плотного гребенного хлопка. Прямой крой, ровная горловина с двойной строчкой — не просвечивает и держит форму после сотни стирок.":["Футболка з щільної гребінної бавовни. Прямий крій, рівна горловина з подвійною строчкою — не просвічує і тримає форму після сотні прань.","T-shirt in heavy combed cotton. Straight cut, a clean neckline with double stitching — it’s not see-through and holds its shape after a hundred washes."],"Футболки":["Футболки","T-shirts"],"Футер 3-нитка, 400 г/м²":["Футер 3-нитка, 400 г/м²","3-thread fleece, 400 g/m²"],"Хвоя":["Хвоя","Pine"],"Хит":["Хіт","Bestseller"],"Хлопковый канвас, 340 г/м²":["Бавовняний канвас, 340 г/м²","Cotton canvas, 340 g/m²"],"Хлопковый твил, 280 г/м²":["Бавовняний твіл, 280 г/м²","Cotton twill, 280 g/m²"],"Хлопок 100%, 240 г/м²":["Бавовна 100%, 240 г/м²","Cotton 100%, 240 g/m²"],"Хлопок 100%, 260 г/м²":["Бавовна 100%, 260 г/м²","Cotton 100%, 260 g/m²"],"Хлопок 100%, 320 г/м²":["Бавовна 100%, 320 г/м²","Cotton 100%, 320 g/m²"],"Хлопок 70%, лён 30%":["Бавовна 70%, льон 30%","Cotton 70%, linen 30%"],"Худи":["Худі","Hoodie"],"Худи «Тишина»":["Худі «Тиша»","“Silence” hoodie"],"Цвет":["Колір","Colour"],"Цвет флагмана":["Колір флагмана","Flagship colour"],"Цвет:":["Колір:","Colour:"],"Чёрный":["Чорний","Black"],"Шалфей":["Шавлія","Sage"],"Шапка «Бини»":["Шапка «Біні»","“Beanie” hat"],"Шапка из мериносовой шерсти. Двойная резинка, не колется, сохраняет тепло при −15.":["Шапка з мериносової вовни. Подвійна резинка, не колеться, зберігає тепло при −15.","Merino wool hat. Double ribbing, doesn’t itch, keeps you warm at −15."],"Шерсть 80%, 620 г/м²":["Вовна 80%, 620 г/м²","Wool 80%, 620 g/m²"],"Широкие брюки из льна и вискозы. Свободная посадка и мягкая драпировка, на эластичном поясе со шнуром.":["Широкі штани з льону й віскози. Вільна посадка і м’яка драпіровка, на еластичному поясі зі шнурком.","Wide trousers in linen and viscose. Relaxed fit and soft drape, on an elastic drawstring waist."],"Широкий крой":["Широкий крій","Wide cut"],"Шоппер «Канвас»":["Шопер «Канвас»","“Canvas” tote"],"Шоппер из плотного канваса 12 унций. Усиленные ручки, вмещает ноутбук 15″ и пару книг.":["Шопер із щільного канвасу 12 унцій. Посилені ручки, вміщує ноутбук 15″ і пару книг.","Tote in heavy 12 oz canvas. Reinforced handles, fits a 15″ laptop and a couple of books."],"Шоурум в Берлине — по записи":["Шоурум у Берліні — за записом","Showroom in Berlin — by appointment"],"шт.":["шт.","pcs"],"Экономия":["Економія","You save"],"Это демо: оформление заказа не подключено":["Це демо: оформлення замовлення не підключене","This is a demo: checkout is not connected"]}</script>
+<script>window.__i18nCfg={"--sw-fg":"#171715","--sw-bg":"#F3F0E9","--sw-ac":"#171715","--sw-r":"0px"};</script>
+<script>
+(()=>{
+'use strict';
+const D=JSON.parse(document.getElementById('i18n-dict').textContent);
+const L=['ru','uk','en'],NAMES={ru:'Русский',uk:'Українська',en:'English'},LBL={ru:'RU',uk:'UA',en:'EN'};
+const CYR=/[А-Яа-яЁёІіЇїЄєҐґ]/;
+const norm=s=>s.replace(/[\s  ]+/g,' ').trim();
+const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const keys=Object.keys(D).filter(k=>CYR.test(k)).sort((a,b)=>b.length-a.length);
+const LET='А-Яа-яЁёІіЇїЄєҐґ';const RE=new RegExp('(?:'+keys.map(k=>(new RegExp('^['+LET+'A-Za-z]').test(k)?'(?<!['+LET+'A-Za-z])':'')+esc(k).replace(/ /g,'[\\s\\u00A0]+')+(new RegExp('['+LET+']$').test(k)?'(?!['+LET+'])':'')).join('|')+')','g');
+let lang='ru';
+const idx=l=>l==='uk'?0:1;
+function tr(s,l){
+  if(l==='ru'||!CYR.test(s))return s;
+  const n=norm(s),e=D[n];
+  if(e&&e[idx(l)]){return s.match(/^\s*/)[0]+e[idx(l)]+s.match(/\s*$/)[0]}
+  return s.replace(RE,m=>{const v=D[norm(m)];return v&&v[idx(l)]?v[idx(l)]:m});
+}
+const T=new WeakMap(),A=['placeholder','aria-label','title','alt'],AT=new WeakMap();
+const skip=n=>{const p=n.parentNode;return !p||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.nodeName)||(p.closest&&p.closest('.i18n-sw'))};
+function doText(n){
+  if(skip(n))return;
+  const r=T.get(n);
+  const orig=r&&n.data===r.s?r.o:n.data;
+  if(!CYR.test(orig)){T.delete(n);return}
+  const out=tr(orig,lang);
+  if(out!==n.data)n.data=out;
+  T.set(n,{o:orig,s:out});
+}
+function doAttr(el){
+  if(!el.getAttribute||el.closest('.i18n-sw'))return;
+  for(const a of A){
+    if(!el.hasAttribute(a))continue;
+    const v=el.getAttribute(a);
+    let m=AT.get(el);const r=m&&m[a];
+    const orig=r&&v===r.s?r.o:v;
+    if(!CYR.test(orig)){if(r)delete m[a];continue}
+    const out=tr(orig,lang);
+    if(out!==v)el.setAttribute(a,out);
+    if(!m){m={};AT.set(el,m)}m[a]={o:orig,s:out};
+  }
+}
+function walk(root){
+  if(root.nodeType===3){doText(root);return}
+  if(root.nodeType!==1)return;
+  doAttr(root);
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT);
+  let n;while((n=w.nextNode())){n.nodeType===3?doText(n):doAttr(n)}
+}
+const mo=new MutationObserver(ms=>{
+  for(const m of ms){
+    if(m.type==='childList')m.addedNodes.forEach(walk);
+    else if(m.type==='characterData')doText(m.target);
+    else if(m.type==='attributes')doAttr(m.target);
+  }
+});
+function start(){mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:A})}
+function setLang(l,save=true){
+  if(!L.includes(l))l='ru';
+  lang=l;
+  document.documentElement.lang=l;
+  if(save){try{localStorage.setItem('site-lang',l)}catch(e){}}
+  mo.disconnect();
+  walk(document.documentElement);
+  start();
+  const cur=document.querySelector('.i18n-cur');if(cur)cur.textContent=LBL[l];
+  document.querySelectorAll('.i18n-menu button').forEach(b=>b.setAttribute('aria-checked',b.dataset.l===l));
+  document.dispatchEvent(new CustomEvent('i18n',{detail:l}));
+}
+/* switcher UI */
+const css=`.i18n-sw{position:relative;display:inline-block;font-size:13px;font-weight:500;line-height:1;font-family:inherit;--fg:var(--sw-fg,#111);--bg:var(--sw-bg,#fff);--ac:var(--sw-ac,#111)}
+.i18n-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 11px;border:1.5px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:600;letter-spacing:.06em;cursor:pointer;border-radius:var(--sw-r,0)}
+.i18n-btn::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.i18n-btn:hover{opacity:.75}
+.i18n-menu{position:absolute;right:0;top:calc(100% + 6px);z-index:300;min-width:150px;margin:0;padding:4px;list-style:none;background:var(--bg);color:var(--fg);border:1.5px solid var(--fg);border-radius:var(--sw-r,0);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+.i18n-menu[hidden]{display:none}
+.i18n-menu button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:42px;padding:0 12px;background:transparent;border:0;color:inherit;font:inherit;font-weight:500;text-align:left;cursor:pointer;gap:12px;border-radius:calc(var(--sw-r,0px) - 2px)}
+.i18n-menu button:hover{background:var(--ac);color:var(--sw-ac-fg,#fff)}
+.i18n-menu button[aria-checked=true]::after{content:"✓";font-weight:700}
+.i18n-fixed{position:fixed;top:10px;right:10px;z-index:300}
+@media(max-width:700px){.i18n-btn{min-height:38px;padding:0 8px;gap:4px}}`;
+function build(){
+  const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+  const sw=document.createElement('div');sw.className='i18n-sw';sw.setAttribute('translate','no');
+  sw.innerHTML=`<button type="button" class="i18n-btn" aria-haspopup="menu" aria-expanded="false" aria-label="Language"><span class="i18n-cur">RU</span></button><ul class="i18n-menu" role="menu" hidden>${L.map(l=>`<li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-l="${l}"><span>${NAMES[l]}</span></button></li>`).join('')}</ul>`;
+  Object.entries(window.__i18nCfg||{}).forEach(([k,v])=>sw.style.setProperty(k,v));
+  const host=document.querySelector('.hdr-r');
+  if(host)host.prepend(sw);else{sw.classList.add('i18n-fixed');document.body.appendChild(sw)}
+  const btn=sw.querySelector('.i18n-btn'),menu=sw.querySelector('.i18n-menu');
+  const close=(f)=>{menu.hidden=true;btn.setAttribute('aria-expanded','false');if(f)btn.focus()};
+  btn.addEventListener('click',e=>{e.stopPropagation();const o=menu.hidden;menu.hidden=!o;btn.setAttribute('aria-expanded',String(o));if(o)menu.querySelector('[aria-checked=true]')?.focus()});
+  menu.addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(!b)return;setLang(b.dataset.l);close(true)});
+  document.addEventListener('click',e=>{if(!sw.contains(e.target))close()});
+  sw.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){if(!menu.hidden){e.stopPropagation();close(true)}return}
+    if(menu.hidden||(e.key!=='ArrowDown'&&e.key!=='ArrowUp'))return;
+    e.preventDefault();const b=[...menu.querySelectorAll('button')],i=b.indexOf(document.activeElement);
+    b[(i+(e.key==='ArrowDown'?1:-1)+b.length)%b.length].focus();
+  },true);
+}
+function initial(){
+  const q=new URLSearchParams(location.search).get('lang');
+  if(q&&L.includes(q))return q;
+  try{const s=localStorage.getItem('site-lang');if(s&&L.includes(s))return s}catch(e){}
+  const n=(navigator.language||'ru').toLowerCase();
+  return n.startsWith('uk')?'uk':n.startsWith('ru')?'ru':'en';
+}
+build();
+setLang(initial(),false);
+window.setSiteLang=setLang;
+})();
+
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
